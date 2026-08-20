@@ -1,6 +1,6 @@
 # Hi there, I'm Miftah 👋
 
-### Software Engineer | Backend & AI Engineer | Full-Stack Developer | Competitive Programmer
+### Software Engineer |AI Engineer | Full-Stack Developer  | Competitive Programmer
 
 I'm a Computer Science & Engineering student passionate about **building scalable software, intelligent systems, and solving complex problems**.
 
@@ -71,9 +71,9 @@ A Flutter e-commerce application built using **Clean Architecture, BLoC, reposit
 
 ## 🧠 Competitive Programming
 
-I actively practice competitive programming to strengthen my **algorithmic thinking, problem-solving, and optimization skills**, with **500+ problems solved across LeetCode and Codeforces**.
+I actively practice competitive programming to strengthen my **algorithmic thinking, problem-solving, and optimization skills**, with **600+ problems solved across LeetCode and Codeforces**.
 
-I enjoy working with **Data Structures, Algorithms, Graphs, Dynamic Programming, Greedy Algorithms, Trees, Binary Search, and Complexity Analysis**.
+I enjoy working with **Data Structures, Algorithms**.
 
 ---
 
