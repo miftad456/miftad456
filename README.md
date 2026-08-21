@@ -8,7 +8,7 @@ My main interests are **Backend Engineering, AI Engineering, System Design, Dist
 
 🎓 Computer Science & Engineering @ Adama Science and Technology University  
 🚀 A2SV Trainee — African to Silicon Valley  
-🧠 500+ problems solved on LeetCode & Codeforces  
+🧠 600+ problems solved on LeetCode & Codeforces  
 👨‍🏫 Competitive Programming Mentor at CSEC  
 ⚙️ Interested in Backend Engineering, AI & Distributed Systems  
 
