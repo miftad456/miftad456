@@ -64,10 +64,6 @@ A task management system focused on **Clean Architecture, maintainability, separ
 ### SraHub
 A platform concept focused on **connecting African tech talent with opportunities, collaboration, and real-world projects**.
 
-### ShopEasy
-A Flutter e-commerce application built using **Clean Architecture, BLoC, repository patterns, and TDD principles**.
-
----
 
 ## 🧠 Competitive Programming
 
