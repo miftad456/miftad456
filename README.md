@@ -2,19 +2,24 @@
 
 ### Software Engineer | AI Engineer | Backend & Full-Stack Developer | Mobile Developer
 
-**I build intelligent systems, scalable software, and meaningful digital products.**
+**Building intelligent systems, scalable software, and meaningful digital products.**
 
-I'm a Computer Science & Engineering student and software engineer passionate about solving real-world problems through technology. I enjoy going beyond writing code — understanding problems, designing reliable architectures, engineering intelligent solutions, and building products that create meaningful impact.
+I'm a Computer Science & Engineering student and software engineer passionate about solving real-world problems through technology.
 
-My interests span **AI Engineering, Backend Engineering, System Design, Distributed Systems, Full-Stack Development, Mobile Applications, and Competitive Programming.**
+I enjoy designing reliable architectures, developing intelligent applications, engineering scalable backend systems, and building products that make a meaningful impact.
 
-I believe great software is not just about making things work. It's about making them **reliable, scalable, maintainable, intelligent, and useful.**
+My interests include **AI Engineering, Backend Engineering, System Design, Distributed Systems, Full-Stack Development, Mobile Applications, and Competitive Programming.**
 
 🎓 Computer Science & Engineering @ Adama Science and Technology University
+
 🚀 A2SV — Africa to Silicon Valley
+
 🧠 600+ Problems Solved on LeetCode & Codeforces
+
 👨‍🏫 Competitive Programming Mentor @ CSEC-ASTU
+
 🤖 Building AI-powered applications and intelligent automation
+
 📱 Developing cross-platform mobile applications with Flutter
 
 ---
@@ -23,7 +28,7 @@ I believe great software is not just about making things work. It's about making
 
 \<table>
 \<tr>
-\<td width="50%">
+\<td width="50%" valign="top">
 
 ### 🤖 AI Engineering
 
@@ -31,24 +36,29 @@ I believe great software is not just about making things work. It's about making
 - Retrieval-Augmented Generation (RAG)
 - AI Agents and Agentic Workflows
 - LangChain & LangGraph
-- AI workflow automation with n8n
-- Prompt and Context Engineering
-- AI-powered APIs and integrations
+- n8n Workflow Automation
+- Prompt & Context Engineering
+- AI API Integration
+- Vector Search
 
-\</td> \<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
-### ⚙️ Backend & Software Engineering
+### ⚙️ Backend Engineering
 
 - Scalable Backend Systems
 - RESTful API Development
-- Database Architecture & Design
+- Database Architecture
 - System Design
 - Distributed Systems
 - Authentication & Authorization
-- Caching and Performance Optimization
+- Caching & Performance Optimization
 - Clean Architecture
 
-\</td> \</tr> \<tr> \<td width="50%">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🌐 Full-Stack Development
 
@@ -60,7 +70,8 @@ I believe great software is not just about making things work. It's about making
 - Modern Web Applications
 - API Integration
 
-\</td> \<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
 ### 📱 Mobile Development
 
@@ -69,10 +80,12 @@ I believe great software is not just about making things work. It's about making
 - BLoC State Management
 - Clean Architecture
 - REST API Integration
-- Real-time Application Development
+- Real-time Applications
 - Responsive Mobile UI
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -80,27 +93,36 @@ I believe great software is not just about making things work. It's about making
 
 ### 💻 Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css](https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css](https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css)" />
+\</p>
 
 ### 🤖 AI Engineering & Automation
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" /> \<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" height="48" alt="LangChain"/> \<img src="[https://cdn.simpleicons.org/n8n/EA4B71](https://cdn.simpleicons.org/n8n/EA4B71)" height="48" alt="n8n"/> \<img src="[https://cdn.simpleicons.org/openai/412991](https://cdn.simpleicons.org/openai/412991)" height="48" alt="OpenAI"/> \</p>
-
-**Technologies & Concepts:**
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" height="48" alt="LangChain" />
+\<img src="[https://cdn.simpleicons.org/n8n/EA4B71](https://cdn.simpleicons.org/n8n/EA4B71)" height="48" alt="n8n" />
+\<img src="[https://cdn.simpleicons.org/openai/412991](https://cdn.simpleicons.org/openai/412991)" height="48" alt="OpenAI" />
+\</p>
 
 `LangChain` `LangGraph` `n8n` `RAG` `LLMs` `AI Agents` `Agentic Workflows` `Prompt Engineering` `Context Engineering` `AI Automation` `Vector Search`
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend & Web Frameworks
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs](https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs](https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs)" />
+\</p>
 
-`Django REST Framework` · `REST APIs` · `WebSockets` · `API Integration`
+`Django REST Framework` `REST APIs` `WebSockets` `API Integration`
 
 ### 📱 Mobile Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
+\</p>
 
-`Flutter` · `Dart` · `BLoC` · `Clean Architecture` · `Cross-platform Development`
+`Flutter` `Dart` `BLoC` `Clean Architecture` `Cross-platform Development`
 
 ### 🗄️ Databases & Caching
 
@@ -108,18 +130,20 @@ I believe great software is not just about making things work. It's about making
 \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" />
 \</p>
 
-`PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `Database Design` · `Query Optimization`
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `Database Design` `Query Optimization`
 
-### ☁️ DevOps, Infrastructure & Developer Tools
+### ☁️ DevOps & Developer Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash](https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash](https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash)" />
+\</p>
 
-`Docker` · `Linux` · `Git` · `GitHub` · `Postman` · `Swagger/OpenAPI` · `CI/CD` · `GitHub Actions`
+`Docker` `Linux` `Git` `GitHub` `Postman` `Swagger/OpenAPI` `CI/CD` `GitHub Actions`
 
 ### 🏗️ Software Engineering & Architecture
 
 - System Design & Scalable Architecture
-- Object-Oriented Programming (OOP)
+- Object-Oriented Programming
 - Data Structures & Algorithms
 - Clean Architecture & SOLID Principles
 - Design Patterns
@@ -144,7 +168,7 @@ An intelligent platform designed to automate job discovery and help developers f
 
 ### 📱 ShopConnect
 
-**A Smart Shopping & Live Commerce Platform**
+**Smart Shopping & Live Commerce Platform**
 
 A mobile-first platform connecting customers and shop owners through product discovery, live shopping experiences, and location-based shop discovery.
 
@@ -157,6 +181,7 @@ A mobile-first platform connecting customers and shop owners through product dis
 A platform focused on connecting developers with employers, creating opportunities for collaboration, and making technical talent easier to discover.
 
 **Role:** Mobile App Developer
+
 **Focus:** Mobile Development · API Integration · Product Engineering
 
 ### 🏗️ Task Flow
@@ -171,9 +196,9 @@ A task management application focused on clean software architecture, separation
 
 ## 🧠 Competitive Programming
 
-I actively practice competitive programming because I believe strong engineering starts with strong problem-solving skills.
+I actively practice competitive programming to strengthen my algorithmic thinking, analytical skills, and ability to solve complex problems efficiently.
 
-With **600+ problems solved across LeetCode and Codeforces**, I continuously improve my algorithmic thinking, analytical skills, and ability to solve complex problems efficiently.
+With **600+ problems solved across LeetCode and Codeforces**, I continuously challenge myself to become a better problem solver.
 
 **Areas of Interest:**
 
@@ -190,8 +215,6 @@ I also contribute to the developer community as a **Competitive Programming Ment
 ---
 
 ## 📚 Currently Exploring & Improving
-
-I'm continuously expanding my engineering knowledge and exploring technologies that help me build better systems.
 
 | Area              | Focus                                          |
 | ----------------- | ---------------------------------------------- |
@@ -225,17 +248,15 @@ I'm always interested in connecting with developers, engineers, innovators, and 
 
 Whether it's **AI Engineering, scalable backend systems, mobile applications, system architecture, open-source collaboration, or an interesting product idea**, I'm always happy to connect.
 
-\<p align="center">
-\<a href="mailto\:miftahhusen562\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/miftah-hussien-2627b1358/](https://www.linkedin.com/in/miftah-hussien-2627b1358/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/miftad456](https://github.com/miftad456)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\</p>
+\<div align="center">
+
+\<a href="mailto\:miftahhusen562\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/in/miftah-hussien-2627b1358/](https://www.linkedin.com/in/miftah-hussien-2627b1358/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="[https://github.com/miftad456](https://github.com/miftad456)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
 
 ---
 
