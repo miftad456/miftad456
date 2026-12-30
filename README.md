@@ -166,14 +166,6 @@ An intelligent platform designed to automate job discovery and help developers f
 
 **Tech:** Python · FastAPI · MongoDB · n8n · AI Integration
 
-### 📱 ShopConnect
-
-**Smart Shopping & Live Commerce Platform**
-
-A mobile-first platform connecting customers and shop owners through product discovery, live shopping experiences, and location-based shop discovery.
-
-**Tech:** Flutter · Dart · BLoC · Clean Architecture · WebRTC · Zego · OpenStreetMap
-
 ### 🌍 SraHub
 
 **Connecting African Tech Talent With Opportunities**
