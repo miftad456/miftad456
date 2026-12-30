@@ -26,9 +26,9 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 
 ## 🧑‍💻 What I Do
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🤖 AI Engineering
 
@@ -41,8 +41,8 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 - AI API Integration
 - Vector Search
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ⚙️ Backend Engineering
 
@@ -55,10 +55,10 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 - Caching & Performance Optimization
 - Clean Architecture
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 Full-Stack Development
 
@@ -70,8 +70,8 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 - Modern Web Applications
 - API Integration
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 📱 Mobile Development
 
@@ -83,9 +83,9 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 - Real-time Applications
 - Responsive Mobile UI
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -93,50 +93,50 @@ My interests include **AI Engineering, Backend Engineering, System Design, Distr
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css](https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,go,js,ts,dart,html,css" />
+</p>
 
 ### 🤖 AI Engineering & Automation
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-\<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" height="48" alt="LangChain" />
-\<img src="[https://cdn.simpleicons.org/n8n/EA4B71](https://cdn.simpleicons.org/n8n/EA4B71)" height="48" alt="n8n" />
-\<img src="[https://cdn.simpleicons.org/openai/412991](https://cdn.simpleicons.org/openai/412991)" height="48" alt="OpenAI" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="48" alt="LangChain" />
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" />
+<img src="https://cdn.simpleicons.org/openai/412991" height="48" alt="OpenAI" />
+</p>
 
 `LangChain` `LangGraph` `n8n` `RAG` `LLMs` `AI Agents` `Agentic Workflows` `Prompt Engineering` `Context Engineering` `AI Automation` `Vector Search`
 
 ### ⚙️ Backend & Web Frameworks
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs](https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,react,nextjs" />
+</p>
 
 `Django REST Framework` `REST APIs` `WebSockets` `API Integration`
 
 ### 📱 Mobile Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
+</p>
 
 `Flutter` `Dart` `BLoC` `Clean Architecture` `Cross-platform Development`
 
 ### 🗄️ Databases & Caching
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+</p>
 
 `PostgreSQL` `MySQL` `MongoDB` `Redis` `Database Design` `Query Optimization`
 
 ### ☁️ DevOps & Developer Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash](https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,githubactions,bash" />
+</p>
 
 `Docker` `Linux` `Git` `GitHub` `Postman` `Swagger/OpenAPI` `CI/CD` `GitHub Actions`
 
@@ -230,15 +230,15 @@ I also contribute to the developer community as a **Competitive Programming Ment
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=miftad456&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=miftad456\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=miftad456&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=miftad456&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=miftad456\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miftad456&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=miftad456&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=miftad456\&theme=tokyonight\&hide_border=true)" />
+<img width="90%" src="https://streak-stats.demolab.com?user=miftad456&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
@@ -248,22 +248,22 @@ I'm always interested in connecting with developers, engineers, innovators, and 
 
 Whether it's **AI Engineering, scalable backend systems, mobile applications, system architecture, open-source collaboration, or an interesting product idea**, I'm always happy to connect.
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:miftahhusen562\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="mailto:miftahhusen562\@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a>
 
-\<a href="[https://www.linkedin.com/in/miftah-hussien-2627b1358/](https://www.linkedin.com/in/miftah-hussien-2627b1358/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/miftah-hussien-2627b1358/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
 
-\<a href="[https://github.com/miftad456](https://github.com/miftad456)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/miftad456"> <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Think Deeply. Engineer Intelligently. Build Meaningfully.
 
 **Build. Learn. Solve. Scale. 🚀**
 
-\</div>
+</div>
